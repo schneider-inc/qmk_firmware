@@ -21,7 +21,7 @@ enum layers { _QWERTY, _LOWER, _RAISE, _ADJUST };
 #    ifdef OLED_ENABLE
 
 oled_rotation_t oled_init_kb(oled_rotation_t rotation) {
-    return OLED_ROTATION_270;
+    return OLED_ROTATION_180;
 }
 
 // NOTE: Most of the OLED code was originally written by Soundmonster for the Corne,

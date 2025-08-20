@@ -1,4 +1,4 @@
-/* Copyright 2019 MechMerlin
+/KC_RALT* Copyright 2019 MechMerlin
  * Copyright 2020 @ben_roe (keycapsss.com)
  *
  * This program is free software: you can redistribute it and/or modify
